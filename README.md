@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="1797333097752_image.png" alt="Banner" width="100%">
-</div>div>
-
+<img src="1797333097752_image.png" alt="Banner" width="100%">
+</div>
 <br>
 
-<h2 align="center">Sobre mim</h2>h2>
+
+<h2 align="center">Sobre mim</h2>
 
 ---
 
@@ -14,13 +14,11 @@ AI Assisted Developer | Desenvolvedor de soluções digitais com IA. Transforman
 
 ---
 
-<h2 align="center">Conecte-se</h2>h2>
-
+<h2 align="center">Conecte-se</h2>
 <p align="center">
-  <a href="https://github.com/raulbarbosamachado2009-beep">
-      <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>a>
-</p>p>
+<a href="https://github.com/raulbarbosamachado2009-beep">
+<img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+</p>
 
 > Construir, testar, melhorar. De novo.
-> 
