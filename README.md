@@ -29,32 +29,33 @@ Desenvolvedor de soluções digitais com IA · São Paulo, Brasil
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 <a href="https://portfolioraulmachado.vercel.app/"><img src="https://image.thum.io/get/width/900/crop/560/https://portfolioraulmachado.vercel.app/" alt="Portfólio" width="100%"></a>
 <br>
 <b>PORTFÓLIO</b> · site pessoal com meus projetos e contato.
-</td>
-<td width="50%" valign="top">
-<a href="https://founders-site-two.vercel.app/"><img src="https://image.thum.io/get/width/900/crop/560/https://founders-site-two.vercel.app/" alt="Site Founders" width="100%"></a>
-<br>
-<b>FOUNDER'S</b> · site institucional.
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/raulbarbosamachado2009-beep/GoClient"><img src="https://img.shields.io/badge/GOCLIENT-0d1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="GOCLIENT"></a><br>
 Ecossistema multiplataforma que une recursos automotivos, ferramentas digitais e IA. <sub>TypeScript</sub>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/raulbarbosamachado2009-beep/Axia"><img src="https://img.shields.io/badge/AXIA-0d1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="AXIA"></a><br>
 Criador profissional de imagens, focado em gerar imagens que convertem.
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/raulbarbosamachado2009-beep/bengalaAPP-raul-"><img src="https://img.shields.io/badge/BENGALA%20APP-0d1117?style=for-the-badge&logo=kotlin&logoColor=58A6FF" alt="BENGALA%20APP"></a><br>
 Aplicativo desenvolvido em Kotlin. <sub>Kotlin</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/raulbarbosamachado2009-beep/Founder-s-"><img src="https://img.shields.io/badge/FOUNDER--S-0d1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="FOUNDER--S"></a><br>
+Site institucional do projeto Founders.
 </td>
 </tr>
 </table>
