@@ -92,7 +92,7 @@ Aplicativo desenvolvido em Kotlin.
 <h2 align="center">Contribuições</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raulbarbosamachado2009-beep&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&title=Contribution%20Graph" alt="Gráfico de contribuições" width="100%">
+  <img src="https://streak-stats.demolab.com?user=raulbarbosamachado2009-beep&theme=dark&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&locale=pt_BR" alt="Streak de commits" width="100%">
 </p>
 
 <p align="center">
