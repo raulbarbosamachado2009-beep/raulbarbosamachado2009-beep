@@ -5,19 +5,15 @@
 <br>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=1500&pause=100000&color=FFFFFF&center=true&vCenter=true&width=760&height=60&repeat=false&lines=Fala%2C+eu+sou+o+Raul+Machado" alt="Fala, eu sou o Raul Machado">
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3500&pause=1000&color=8B949E&center=true&vCenter=true&width=640&height=40&repeat=true&lines=AI-Assisted+Developer;Transformando+ideias+em+aplica%C3%A7%C3%B5es;Construindo+o+GoClient;Do+prompt+ao+produto" alt="AI-Assisted Developer">
-</p>
-
-<p align="center">Desenvolvedor de soluções digitais com IA, do primeiro prompt até o produto rodando.</p>
-
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=1500&pause=100000&color=FFFFFF&center=true&vCenter=true&width=760&height=46&repeat=false&lines=Fala%2C+eu+sou+o+Raul+Machado" alt="Fala, eu sou o Raul Machado">
 <br>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3500&pause=1000&color=8B949E&center=true&vCenter=true&width=640&height=30&repeat=true&lines=AI-Assisted+Developer;Transformando+ideias+em+aplica%C3%A7%C3%B5es;Construindo+o+GoClient;Do+prompt+ao+produto" alt="AI-Assisted Developer">
+<br>
+Desenvolvedor de soluções digitais com IA, do primeiro prompt até o produto rodando.
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=700&pause=100000&color=FFFFFF&center=true&vCenter=true&width=420&height=50&repeat=false&lines=Sobre+mim" alt="Sobre mim">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=700&pause=100000&color=FFFFFF&center=true&vCenter=true&width=420&height=36&repeat=false&lines=Sobre+mim" alt="Sobre mim">
 </p>
 
 <table>
@@ -47,10 +43,8 @@ const raul = {
 </tr>
 </table>
 
-<br>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=700&pause=100000&color=FFFFFF&center=true&vCenter=true&width=560&height=50&repeat=false&lines=Projetos+em+destaque" alt="Projetos em destaque">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=700&pause=100000&color=FFFFFF&center=true&vCenter=true&width=560&height=36&repeat=false&lines=Projetos+em+destaque" alt="Projetos em destaque">
 </p>
 
 <table>
@@ -76,10 +70,8 @@ Aplicativo desenvolvido em Kotlin.
 </tr>
 </table>
 
-<br>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=700&pause=100000&color=FFFFFF&center=true&vCenter=true&width=420&height=50&repeat=false&lines=Conecte-se" alt="Conecte-se">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=700&pause=100000&color=FFFFFF&center=true&vCenter=true&width=420&height=36&repeat=false&lines=Conecte-se" alt="Conecte-se">
 </p>
 
 <p align="center">
@@ -89,20 +81,16 @@ Aplicativo desenvolvido em Kotlin.
   <a href="https://portfolioraulmachado.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="vercel" height="56"></a>
 </p>
 
-<br>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=700&pause=100000&color=FFFFFF&center=true&vCenter=true&width=420&height=50&repeat=false&lines=Stack" alt="Stack">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=700&pause=100000&color=FFFFFF&center=true&vCenter=true&width=420&height=36&repeat=false&lines=Stack" alt="Stack">
 </p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,kotlin,vercel,git,github&theme=dark" alt="Stack" height="56">
 </p>
 
-<br>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=700&pause=100000&color=FFFFFF&center=true&vCenter=true&width=420&height=50&repeat=false&lines=Estat%C3%ADsticas" alt="Estatísticas">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=700&pause=100000&color=FFFFFF&center=true&vCenter=true&width=420&height=36&repeat=false&lines=Estat%C3%ADsticas" alt="Estatísticas">
 </p>
 
 <p align="center">
